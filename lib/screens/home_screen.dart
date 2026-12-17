@@ -29,6 +29,13 @@ class HomeScreen extends StatelessWidget {
             PermissionsScreen(),
           ],
         ),
+        floatingActionButton: FloatingActionButton(
+          onPressed: () => Get.toNamed('/chat'),
+          backgroundColor: AppColors.primary,
+          foregroundColor: Colors.white,
+          tooltip: 'Abrir chat',
+          child: const Icon(Icons.chat_bubble_outline),
+        ),
         bottomNavigationBar: NavigationBar(
           selectedIndex: c.currentIndex.value,
           backgroundColor: Colors.white,
